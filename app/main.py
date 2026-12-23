@@ -32,7 +32,7 @@ BASE = Path(__file__).resolve().parent
 
 # Create the FastAPI application.
 app = FastAPI(
-    title='Atlas Enterprise RAG',
+    title='DocuMind Enterprise RAG',
     docs_url='/api/docs'
 )
 
